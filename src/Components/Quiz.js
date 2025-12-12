@@ -216,7 +216,7 @@ const Quiz = () => {
       </div>
 
       <img
-        src="/animation.gif"
+        src="/Animation.gif"
         alt="Paw"
         className="absolute bottom-[28px] left-[78px] w-[92px]"
       />
